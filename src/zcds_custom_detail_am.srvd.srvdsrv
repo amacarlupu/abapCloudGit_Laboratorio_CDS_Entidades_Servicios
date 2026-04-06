@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition - Custom Entity'
+define service ZCDS_CUSTOM_DETAIL_AM {
+  expose ZCDS_CUSTOM_DETAIL_AM as Laboratorio04CDS;
+}
